@@ -194,7 +194,7 @@ Was the operation successful or did it generate an error?
 
 | Event Time | User | Event Name | Service | Region | Read-only | Result | Activity |
 |---|---|---|---|---|---|---|---|
-| October 31, 2026, 10:38:30 (UTC+05:30)) | root | CreateBucket | Amazon S3 | eu-north-1 | false | Failed – BucketAlreadyExists | S3 bucket creation attempt |
+| October 31, 2026, 10:38:30 (UTC+05:30)) | root | CreateBucket | Amazon S3 | eu-north-1 | false | - | S3 bucket creation attempt |
 | October 31, 2026, 10:49:48 (UTC+05:30) | root | AuthorizeSecurityGroupIngress | Amazon EC2 | eu-north-1 | false | Success (no error code recorded) | Security Group Ingress Authorization |
 
 
